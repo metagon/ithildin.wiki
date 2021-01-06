@@ -45,8 +45,11 @@
 | 0x5d63204cad8bbf6dcdb33b67455b782d1b8ad845 | 31249 | 0.6.6 | 0 | 0 | 0 | 10 | 2 | :heavy_check_mark: |
 | 0x339d73f9a0fbd064ea81f274437760a9db934806 | 39560 | 0.6.7 | 9 | 9 | 0 | 41 | 0 | :heavy_check_mark: |
 | 0xaf88ae80cc8fe24ca2a024015f11209791b9c877 | 48600 | 0.6.6 | 1 | n/a | n/a | n/a | n/a |  |
-| 0x184497031808f2b6a2126886c712cc41f146e5dc | 50391 | 0.6.7 | 1 | 1 | 0 | 210 | 13 | :heavy_check_mark: |
+| 0x184497031808f2b6a2126886c712cc41f146e5dc\* | 50391 | 0.6.7 | 1 | 1 | 0 | 210 | 13 | :heavy_check_mark: |
 | 0xb68e3326c7337c2ed294b16a94cdf2373aaa0e19 | 51712 | 0.6.0 | 0 | n/a | n/a | n/a | n/a |  |
 | 0x055acc99a397e52dc58ab734be2c0336d5244a21 | 55122 | 0.6.5 | 2 | n/a | n/a | n/a | n/a |  |
 | 0xa1d0834b4a85b5b8673044c192e13ad1ca99977b | 117735 | 0.6.2 | 3 | 3 | 0 | 37 | 0 | :heavy_check_mark: |
 | 0x37a1392d02c3544031272b43f661568ea1123ee6 | 121159 | 0.6.6 | 1 | n/a | n/a | n/a | n/a |  |
+
+### Footnotes
+\* Extremely large outlier (210 functions). Would require a higher depth limit for traversing the execution graph.
