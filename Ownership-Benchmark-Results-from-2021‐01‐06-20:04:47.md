@@ -52,4 +52,4 @@
 | 0x37a1392d02c3544031272b43f661568ea1123ee6 | 121159 | 0.6.6 | 1 | n/a | n/a | n/a | n/a |  |
 
 ### Footnotes
-\* Extremely large outlier (210 functions). Would require a higher depth limit for traversing the execution graph.
+\* Extremely large outlier (>200 functions). Would require a higher depth limit for traversing the execution graph.
