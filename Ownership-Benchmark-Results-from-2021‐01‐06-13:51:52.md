@@ -13,6 +13,7 @@
 | Execution Timeout       | 60 (sec) |
 | Max Graph Depth         | 128 |
 | Random Seed             | 888 |
+| Sample Size             | 10 |
 | Verification Ratio      | 0.5 |
 | Filename                | compiler.csv |
 | File SHA-256 Checksum   | da6ff7713dd5f1275bdff05fd004dc19114e450be922900d37c27bbf92288898 |
