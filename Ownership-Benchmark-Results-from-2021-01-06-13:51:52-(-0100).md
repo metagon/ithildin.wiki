@@ -9,6 +9,7 @@
 
 | Name                    | Value |
 | :---------------------- | :---- |
+| Ithildin Version        | 0.1.3 |
 | Analysis Strategy       | Ownership |
 | Compiler Target Version | ^0.7.0 |
 | Execution Timeout       | 60 (sec) |
