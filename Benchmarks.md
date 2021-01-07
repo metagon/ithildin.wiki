@@ -9,5 +9,6 @@ Below you will find a list of these benchmarks that have been performed so far.
 ## List of benchmarks
 
 - Ownership
-  - [Benchmark Results from 2021-01-06 13:51:52](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9006-13:51:52)
-  - [Benchmark Results from 2021‐01‐06 20:04:47](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9006-20:04:47)
+  - [Benchmark Results from 2021-01-06 13:51:52 (10 instances)](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9006-13:51:52)
+  - [Benchmark Results from 2021‐01‐06 20:04:47 (10 instances)](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9006-20:04:47)
+  - [Benchmark Results from 2021‐01‐07 18:38:37 (100 instances)](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9007-18:38:37)
