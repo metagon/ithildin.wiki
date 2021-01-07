@@ -6,6 +6,8 @@ The benchmarks are completely reproducible when using the same configuration.
 
 Below you will find a list of these benchmarks that have been performed so far.
 
+> Note: Due to the large amount of contracts analyzed constraints such as graph depth and execution timeout had to be kept low. Increasing those values will yield less false negatives.
+
 ## List of benchmarks
 
 - Ownership
