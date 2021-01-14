@@ -4,14 +4,20 @@ This subset is also picked at random, and the algorithm picks both positive (i.e
 After the validation is finished the program generates a report in Markdown format containing all the relevant details, as seen in the pages of each individual benchmark in this wiki.
 The benchmarks are completely reproducible when using the same configuration.
 
+From version 0.1.5 and above, a database is being populated with the verification data that the user provides.
+Thus, the results don't have to be re-entered again on subsequent runs, making it possible to verify the improvement/decline of a strategy's performance.
+
 Below you will find a list of these benchmarks that have been performed so far.
 
-## List of benchmarks
+### List of benchmarks
 
-> Note: Due to the large amount of contracts analyzed constraints such as graph depth and execution timeout had to be kept low.
-Increasing those values will yield fewer false negatives.
-Furthermore, while conducting these tests and looking at the source code of these contracts, it has come to my attention that some of the functions that were missed weren't even included in the bytecode in the first place.
-**The current benchmarks are therefore inaccurate** and the false negatives need to be verified more closely.
+- Ownership
+  - [Benchmark Results from 2021‐01‐06 18:16:38 (5 instances)](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9014-18:16:38)
+
+### Old benchmarks
+
+> Note: These benchmarks are inaccurate and are only stored here for historical purposes.
+The performance of ithildin has now been improved and the method for verifying the results in these iterations left a lot of room for entering false results.
 
 - Ownership
   - [Benchmark Results from 2021-01-06 13:51:52 (10 instances)](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9006-13:51:52)
