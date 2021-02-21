@@ -17,6 +17,9 @@ Below you will find a list of these benchmarks that have been performed so far.
   - [Benchmark Results from 2021‐01‐14 18:35:28 (98 instances)](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9014-18:35:28)
   - [Benchmark Results from 2021‐01‐06 18:16:38 (5 instances)](https://github.com/metagon/ithildin/wiki/Ownership-Benchmark-Results-from-2021%E2%80%9001%E2%80%9014-18:16:38)
 
+- Role Based Access Control
+  - [Benchmark Results from 2021‐02‐21 01:10:37 (149 instances)](https://github.com/metagon/ithildin/wiki/Role-Based-Access-Control-Benchmark-Results-from-2021%E2%80%9002%E2%80%9021-01:10:37)
+
 ### Old benchmarks
 
 > Note: These benchmarks are inaccurate and are only stored here for historical purposes.
