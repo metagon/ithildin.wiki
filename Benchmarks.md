@@ -23,6 +23,9 @@ Below you will find a list of these benchmarks that have been performed so far.
 - Hash Lock
   - [Benchmark Results from 2021‐02‐21 10:31:04 (150 instances)](https://github.com/metagon/ithildin/wiki/Hash-lock-Benchmark-Results-from-2021%E2%80%9002%E2%80%9021-10:31:04)
 
+- Multiple Authorization
+  - [Benchmark Results from 2021‐02‐21 13:07:32 (150 instances)](https://github.com/metagon/ithildin/wiki/Multiple-Authorization-Benchmark-Results-from-2021%E2%80%9002%E2%80%9021-13:07:32)
+
 ### Old benchmarks
 
 > Note: These benchmarks are inaccurate and are only stored here for historical purposes.
