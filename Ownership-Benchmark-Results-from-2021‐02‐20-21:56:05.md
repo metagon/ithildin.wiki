@@ -1,5 +1,3 @@
-# Ownership Benchmark Results from 2021-02-20 21:56:05 (+0100)
-
 - Start Time: 2021-02-20 21:56:05 (+0100)
 - End Time: 2021-02-21 00:11:02 (+0100)
 - Contracts Analyzed: 148
